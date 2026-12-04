@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   run:
-    uses: ckyrouac/agentic-job/.github/workflows/agentic-job.yml@88851c3c24e0d978fcb1598caa37305f2d973dfd
+    uses: ckyrouac-dev/agentic-job/.github/workflows/agentic-job.yml@88851c3c24e0d978fcb1598caa37305f2d973dfd
     permissions:
       contents: read
       issues: read
@@ -27,7 +27,7 @@ jobs:
       build-binary: true
       id: ${{ github.run_id }}
       task: ${{ inputs.task }}
-      repo: ckyrouac/agentic-sandbox
+      repo: ckyrouac-dev/agentic-sandbox
       base: main
       outputs: create_pull_request,noop
       allow: .github/agentic-job/allow.toml
